@@ -1,0 +1,3 @@
+Test,Variables,Test Statistic,p-value,Decision,Effect Size
+Independent t-test,Overall Rating by Recommendation,t = 9.573,0.000000,Reject H₀,Cohen's d = 1.702 (large)
+One-Way ANOVA,Food Quality by Rating Level,F = 195.061,0.000000,Reject H₀,η² = 0.726 (large)
