@@ -1,0 +1,301 @@
+student_name,phone_number,visit_date,item_ordered,bill_amount_inr,overall_rating,food_quality,value_for_money,service_speed,review_comment,would_recommend
+Rishabh Bhardwaj,8813356886,2026-03-28,Schezwan Noodles,90,3,3,4,3,Food was alright,No
+Pulkit Jain,8742868828,2026-03-20,Veg Sandwich,75,3,2,2,3,Okay for the price,No
+Akshat Pareek,8328728463,2026-03-18,Chicken Burger,95,3,2,2,2,Takes time but okay,Yes
+Aniruddh Vijayvargia,8783197857,2026-03-23,Butter Maggi,80,2,2,2,2,Not worth the wait,No
+Het Mehta,7489254563,2026-03-23,Chicken Momos,120,3,3,3,3,Could be better,Yes
+Rudraksh Agrawal,8514265799,2026-03-22,Chicken Momos,140,4,5,5,4,Chicken momos are a must try,Yes
+Abhyam Mathur,9522575562,2026-03-25,Veg Roll,75,3,4,3,3,Nothing special but good enough,No
+Vedika Garg,8141227216,2026-03-24,Chocolate Shake,80,4,4,4,4,Must visit for students,Yes
+Yashvardhan Rawat,7590801586,2026-03-23,Butter Maggi,90,4,4,4,4,Best cafe near campus,Yes
+Vaibhav Singh,9585329037,2026-03-17,Veg Burger,60,5,5,5,5,Loved the noodles,Yes
+Somansh Goel,7797226012,2026-03-20,Double Egg Oats,65,1,1,1,2,Food was cold,No
+Shagun Kimothi,7066306997,2026-03-30,Grilled Sandwich,70,5,5,5,5,Loved the noodles,Yes
+Soumya Jain,8370291817,2026-03-23,Coffee,30,4,4,3,5,Really tasty food,Yes
+Priyam Paliwal,9647338124,2026-03-23,Mix Paratha,130,2,2,3,1,Could improve quality,Yes
+Satyam Khandkeshar,7731429110,2026-03-31,Paneer Momos,130,5,5,5,4,Must visit for students,Yes
+Aarsh Bharti,8555667651,2026-03-29,Paneer Momos,110,5,5,4,4,Amazing momos!,No
+Saumya Ranga,8730868105,2026-03-26,Egg Noodles,105,2,2,1,2,Taste was off today,No
+Srishti Batham,8155176955,2026-03-28,Schezwan Fried Rice,90,3,4,3,4,Nothing special but good enough,No
+Disha Rastogi,8722448136,2026-03-17,Veg Fried Rice,80,5,5,5,4,Value for money,Yes
+Nitin Kumai,9322981052,2026-03-30,Veg Noodles,80,5,4,5,5,Must visit for students,Yes
+Tia Golyan,9056164955,2026-03-31,Butter Maggi,65,3,4,4,2,Decent food,Yes
+Akshat Agarwal,9445503389,2026-03-29,Chicken Momos,120,3,3,2,4,Decent food,Yes
+Saumya Saini,8871662963,2026-03-26,Veg Noodles,110,4,5,4,4,Chicken momos are a must try,Yes
+Nehal Narang,7026753883,2026-03-23,Schezwan Noodles,90,4,4,5,3,Must visit for students,Yes
+Manan Soni,9320576383,2026-03-24,Egg Fried Rice,150,4,4,4,4,Best maggi near UPES,Yes
+Naman Chanana,9849349722,2026-03-17,Chicken Cheese Burger,140,4,3,4,3,Value for money,Yes
+Eshansh Verma,9258537831,2026-03-22,Mix Paratha,100,4,4,4,4,Cozy place to hang out,Yes
+Harvinder Kaur,9735808537,2026-03-21,Schezwan Fried Rice,120,5,5,5,5,Fresh food every time,No
+Aahana Mittal,9816150444,2026-03-29,Simple Maggi,55,1,1,2,2,Too crowded,No
+Aditya Sisodia,8348840994,2026-03-23,Chicken Roll,80,3,3,3,3,Decent food,Yes
+Garvit Choudhary,7441244663,2026-03-30,Butter Maggi,50,5,4,5,5,Amazing momos!,No
+Vanshika Munjal,8761019678,2026-03-31,Paneer Momos,120,5,5,4,5,Affordable and delicious,Yes
+Vanshika Trikha,8770855700,2026-03-30,Veg Roll,60,4,5,3,4,Must visit for students,Yes
+Vaani Jindal,9131831063,2026-03-23,Veg Sandwich,60,4,4,3,3,Will come again,Yes
+Saksham Bhardwaj,9157683626,2026-03-25,Chicken Sandwich,80,2,1,2,2,Too crowded,No
+Daksh Mehrotra,8199949389,2026-03-28,Tea,15,4,4,4,3,Will come again,Yes
+Mehir Saxena,8796977837,2026-03-28,Egg Noodles,140,4,3,5,3,Really tasty food,Yes
+Somya Vats,9891756179,2026-03-25,Veg Momos,100,3,4,3,3,Average experience,Yes
+Parul Padhee,8981691040,2026-03-29,Schezwan Maggi,75,3,2,4,2,Decent food,No
+Divyanshu Dhyani,8131931511,2026-03-26,Veg Fried Rice,80,4,4,3,4,Must visit for students,Yes
+Bhavika Kanda,8260929647,2026-03-31,Veg Momos,75,1,1,2,1,Too crowded,No
+Harshit Kumar,8795899313,2026-03-20,Chicken Fried Rice,125,4,4,5,3,Best cafe near campus,Yes
+Shaurya Pratap Singh,9839476249,2026-03-24,Chicken Roll,80,3,3,4,3,Could be better,Yes
+Devansh Saini,9517507864,2026-03-20,Dal Tadka,95,4,5,5,3,Best cafe near campus,Yes
+Saksham Raj,8314308421,2026-03-21,Bread Butter,30,3,3,4,4,Food was alright,No
+Bhawani Singh,9563843426,2026-03-23,Chicken Maggi,110,5,4,5,5,Will come again,Yes
+Vaachi Gupta,8718883684,2026-03-24,Egg Noodles,120,4,3,3,5,Best cafe near campus,Yes
+Aryan Sharma,8186125617,2026-03-17,Schezwan Fried Rice,90,5,5,4,5,Affordable and delicious,Yes
+Vansh Shah,9538538251,2026-03-23,Schezwan Chicken Fried Rice,120,5,5,5,4,Cozy place to hang out,Yes
+Aryan Gupta,7663100814,2026-03-22,Paneer Momos,110,4,4,4,4,Cozy place to hang out,Yes
+Dev Batra,8229175900,2026-03-27,Chicken Sandwich,95,2,2,3,3,Service is slow,No
+Vikash Kumar,9528740864,2026-03-27,Cheese Burger,130,4,4,4,4,Value for money,Yes
+Vishesh Singhal,8185345555,2026-03-29,Veg Sandwich,90,4,3,3,5,Value for money,Yes
+Mahika Sharma,7045264581,2026-03-23,Chicken Curry,130,5,5,4,5,Fresh food every time,Yes
+Sanya Agarwal,9667503414,2026-03-28,Butter Maggi,50,4,4,4,3,Affordable and delicious,Yes
+Siddhant Semwal,9663606628,2026-03-19,Paneer Butter Masala,160,3,3,3,2,Okay for the price,Yes
+Diksha Gupta,9139436733,2026-03-30,Egg Roll,60,4,4,3,4,Best cafe near campus,Yes
+Abhinav Sharma,7378387461,2026-03-24,Paneer Momos,110,4,3,4,4,Loved the noodles,Yes
+Kshitij Amrit,7622201654,2026-03-31,Chicken Roll,140,4,3,3,5,Best cafe near campus,Yes
+Ansh Shukla,9924716857,2026-03-19,Egg Noodles,120,4,4,4,5,Chicken momos are a must try,Yes
+Aditya Agarwal,9994214382,2026-03-26,Schezwan Noodles,90,4,3,4,4,Fresh food every time,Yes
+Sanjhi Pareek,8966661351,2026-03-25,Veg Noodles,110,5,5,5,4,Great portions,Yes
+Abhas Agarwal,9418526544,2026-03-17,Coffee,45,4,4,4,5,Affordable and delicious,Yes
+Ahmad Shadan Taiyabi,9361220073,2026-03-31,Chicken Noodles,125,3,3,3,3,Nothing special but good enough,Yes
+Kanika Chaudhary,9472820592,2026-03-23,Veg Noodles,140,2,2,1,3,Not worth the wait,No
+Abhay Chaudhary,7243744231,2026-03-26,Schezwan Chicken Fried Rice,120,3,3,2,3,Average experience,No
+Priyanshi Singhi,9811540956,2026-03-26,Chicken Momos,140,3,3,3,3,Could be better,Yes
+Nivedit Joshi,8882070937,2026-03-27,Tea,65,3,3,3,2,Nothing special but good enough,Yes
+Mann Rana,8796028436,2026-03-17,Egg Roll,60,3,3,3,3,Food was alright,Yes
+Shubh Bhateja,7824972279,2026-03-18,Club Sandwich,90,4,4,4,4,Will come again,Yes
+Kartiken Sharma,9968353204,2026-03-27,Cheese Burger,80,3,3,3,3,Food was alright,No
+Sarthak Jakhmola,8970897765,2026-03-23,Mix Paratha,70,5,5,5,4,Must visit for students,Yes
+Riya Joshi,7745351479,2026-03-19,Egg Omelette,40,2,2,3,3,Not worth the wait,No
+Sumit Malhotra,7533978249,2026-03-30,Black Tea,45,4,4,3,5,Great portions,Yes
+Abhas Jaiswal,7524282218,2026-03-24,Veg Burger,60,4,3,4,3,Must visit for students,Yes
+Prachi Agarwalla,9795758349,2026-03-19,Chicken Burger,80,5,5,4,4,Affordable and delicious,Yes
+Khushi Malik,7591734598,2026-03-17,Cheese Burger,130,3,3,2,2,Nothing special but good enough,No
+Harshil Mittal,7730513739,2026-03-21,Egg Roll,60,4,3,5,4,Amazing momos!,Yes
+Reet Varshney,9131682744,2026-03-23,Chicken Noodles,150,5,5,4,5,Affordable and delicious,Yes
+Manan Nasa,7081182864,2026-03-22,Veg Momos,60,5,5,5,5,Best maggi near UPES,Yes
+Aaditya Raj Dixit,7790388981,2026-03-20,Chocolate Shake,80,5,5,5,4,Best cafe near campus,Yes
+Aman Rathore,9575579548,2026-03-24,Egg Maggi,90,3,3,3,3,Could be better,No
+Suryansh Chauhan,9525014631,2026-03-22,Chicken Noodles,140,3,2,3,3,Average experience,No
+Mradul Lakhotiya,9151273847,2026-03-22,Veg Roll,110,5,4,4,5,Cozy place to hang out,Yes
+Mihika .,8117774584,2026-03-29,Egg Noodles,130,5,5,5,5,Loved the noodles,Yes
+Manan Marwah,8186149359,2026-03-31,Egg Noodles,130,4,4,4,3,Must visit for students,Yes
+Vansh Nathwani,7421496211,2026-03-23,Chicken Burger,80,4,4,3,4,Cozy place to hang out,Yes
+Shivansh Soni,7619289546,2026-03-21,Egg Maggi,60,3,3,3,3,Decent food,Yes
+Manasvi Soni,7026879290,2026-03-29,Lassi,90,5,5,4,5,Value for money,Yes
+Anuja Kotnala,7398550256,2026-03-30,Egg Fried Rice,130,3,4,2,3,Average experience,No
+Rohan Singh,8083793389,2026-03-23,Veg Momos,120,4,4,4,4,Value for money,Yes
+Abhinav Singla,8945575298,2026-03-21,Veg Burger,75,4,4,3,5,Chicken momos are a must try,Yes
+Aryan Kumar,7291415657,2026-03-30,Cheese Burger,80,4,4,4,3,Best cafe near campus,Yes
+Maahi Agarwal,8538427073,2026-03-18,Schezwan Chicken Fried Rice,160,3,3,3,2,Average experience,Yes
+Sneha Chaudhary,7036998038,2026-03-24,Cheese Burger,80,3,3,4,3,Decent food,No
+Arshdeep Garg,9763551839,2026-03-17,Chicken Fried Rice,170,4,3,3,4,Great portions,Yes
+Abhishek Saklani,9168800797,2026-03-28,Schezwan Fried Rice,140,4,5,3,4,Will come again,Yes
+Charvie Ganjoo,7270597444,2026-03-25,Veg Fried Rice,95,4,3,3,3,Best maggi near UPES,Yes
+Cheshtaa Khanna,8843273328,2026-03-17,Double Egg Oats,90,3,4,3,2,Nothing special but good enough,Yes
+Mohd Anas,8318593410,2026-03-22,Veg Momos,100,4,4,4,5,Will come again,Yes
+Ayush Gupta,7812823170,2026-03-20,Chicken Roll,80,4,3,3,3,Must visit for students,Yes
+Aaryan Dinodia,9684346088,2026-03-27,Egg Maggi,110,2,2,3,2,Service is slow,Yes
+Krishnanshu Varshney,8388979095,2026-03-18,Egg Noodles,105,4,5,3,3,Loved the noodles,Yes
+Garvit Gandhi,8310965138,2026-03-29,Chicken Fried Rice,160,3,3,3,3,Okay for the price,Yes
+Sneha Dhir,9894705205,2026-03-27,Egg Curry,90,2,2,2,1,Taste was off today,No
+Raghav Malik,9940728046,2026-03-17,Bread Omelette,100,5,5,5,5,Must visit for students,Yes
+Vedansh Yadav,9814216175,2026-03-29,Schezwan Chicken Noodles,120,4,4,4,3,Best maggi near UPES,No
+Suyash Patnaik,7819510312,2026-03-17,Aloo Tikki Burger,50,5,5,5,5,Will come again,Yes
+Priyal Sharma,7541944441,2026-03-20,Aloo Pyaz Paratha,110,3,3,3,2,Decent food,Yes
+Kinjal Srivastava,8799788677,2026-03-20,Egg Roll,60,5,5,5,5,Cozy place to hang out,Yes
+Vansh Oberoi,7638754377,2026-03-30,Veg Noodles,80,5,5,4,5,Loved the noodles,Yes
+Anirvan Ranjan,7027758595,2026-03-17,Chicken Momos,140,4,5,5,4,Must visit for students,Yes
+Putumbaka Sravya,9787337818,2026-03-26,Rajma Chawal,150,4,5,4,4,Fresh food every time,No
+Ritesh Bhardwaj,8042614537,2026-03-19,Tea,45,4,3,5,4,Fresh food every time,Yes
+Keshav Goyal,8064634663,2026-03-20,Egg Maggi,90,4,4,4,4,Cozy place to hang out,Yes
+Jahanvi Sengar,7722660194,2026-03-19,Mango Shake,85,5,5,5,5,Affordable and delicious,Yes
+Deepak Singh,8798447167,2026-03-24,Tea,15,5,4,5,5,Cozy place to hang out,Yes
+Anima Pandey,8557553014,2026-03-27,Paneer Momos,80,5,5,5,5,Fresh food every time,Yes
+Rajdeep Pal,8565177213,2026-03-18,Chicken Curry,160,3,4,2,3,Average experience,Yes
+Abhinav Malkoti,8217270733,2026-03-26,Schezwan Fried Rice,130,5,4,4,5,Great portions,Yes
+Yashika Garg,8718135295,2026-03-20,Tea,55,5,5,4,5,Best cafe near campus,Yes
+Shubham Mewada,9455540424,2026-03-24,Chicken Curry,170,3,3,2,2,Nothing special but good enough,Yes
+Sneha .,8743374088,2026-03-28,Egg Noodles,90,2,3,3,2,Could improve quality,No
+Mridula Goyal,7735529407,2026-03-21,Veg Momos,75,5,5,4,5,Cozy place to hang out,Yes
+Vinayak Khandelwal,7070211891,2026-03-29,Aloo Pyaz Paratha,60,4,5,5,3,Value for money,Yes
+Darpan Saini,7366623995,2026-03-22,Veg Fried Rice,95,5,5,5,5,Must visit for students,Yes
+Shivang Mangal,9647385696,2026-03-19,Black Tea,30,3,4,2,2,Could be better,No
+Narind Verma,8243528453,2026-03-26,Chocolate Shake,130,5,5,5,5,Value for money,Yes
+Shreya Nigam,9869476001,2026-03-26,Egg Omelette,40,3,3,3,2,Decent food,No
+Krishna Maurya,9823141087,2026-03-28,Schezwan Fried Rice,90,3,4,3,3,Decent food,Yes
+Pihu Gupta,9997529405,2026-03-28,Schezwan Chicken Noodles,120,3,2,3,4,Average experience,No
+Deepanshu Joshi,7011980765,2026-03-18,Paneer & Cheese Combo,160,5,5,5,5,Fresh food every time,Yes
+Atharv Deoskar,7441726318,2026-03-29,Veg Momos,90,5,5,4,5,Must visit for students,Yes
+Manvendra Pratap,8964547971,2026-03-30,Chicken Noodles,110,4,3,5,5,Affordable and delicious,Yes
+Raj Aryan,7674606833,2026-03-19,Veg Sandwich,60,4,3,5,5,Best maggi near UPES,Yes
+Suryansh Khurana,8163826716,2026-03-21,Egg Noodles,130,5,5,5,4,Affordable and delicious,Yes
+Divyanshu Mishra,9932097220,2026-03-18,Schezwan Fried Rice,90,4,4,3,4,Must visit for students,Yes
+Mayank Jaiswal,9310289289,2026-03-26,Veg Burger,110,5,5,5,4,Will come again,Yes
+Atharv Chandorikar,9345594951,2026-03-17,Schezwan Noodles,130,4,3,3,5,Best cafe near campus,Yes
+Chiranshu Agrawal,8248285503,2026-03-31,Grilled Sandwich,70,4,4,3,5,Will come again,Yes
+Vaibhav Jain,8584593961,2026-03-21,Chicken Sandwich,80,4,4,4,4,Best maggi near UPES,Yes
+Sulabh Gupta,7630776478,2026-03-26,Bread Omelette,110,4,4,4,5,Must visit for students,Yes
+Hemang Singh,7749823450,2026-03-27,Chicken Fried Rice,110,5,5,5,5,Best maggi near UPES,Yes
+Shagun Gupta,8117849494,2026-03-31,Egg Noodles,90,4,4,4,4,Great portions,Yes
+Apoorv Bansal,9682772208,2026-03-23,Veg Noodles,120,3,4,3,2,Okay for the price,No
+Jatin Goyal,9952091325,2026-03-23,Chicken Roll,140,5,5,5,5,Chicken momos are a must try,Yes
+Shweta Pant,9916729990,2026-03-28,Butter Maggi,110,4,4,4,3,Chicken momos are a must try,Yes
+Supreet Kaur,9673993471,2026-03-20,Chicken Fried Rice,150,4,3,4,5,Will come again,Yes
+Madhuri Sharma,7581286543,2026-03-18,Veg Roll,60,5,5,5,5,Will come again,Yes
+Vaibhav Bhardwaj,8917634247,2026-03-26,Veg Noodles,80,4,3,3,4,Best cafe near campus,Yes
+Rhythm Gupta,7520752378,2026-03-28,Egg Curry,130,3,4,4,2,Nothing special but good enough,Yes
+Krrish Batra,9619196777,2026-03-30,Aloo Pyaz Paratha,90,5,5,5,5,Amazing momos!,Yes
+Gajendra Kumar Arya,9419121552,2026-03-27,Chicken Momos,95,4,5,4,3,Great portions,Yes
+Zoya .,8164193837,2026-03-20,Chicken Fried Rice,160,4,4,4,4,Best maggi near UPES,Yes
+Tushar Saini,8886460539,2026-03-18,Club Sandwich,90,3,4,3,2,Okay for the price,No
+Vedika Rai,8187701200,2026-03-28,Aloo Pyaz Paratha,75,5,5,5,5,Affordable and delicious,Yes
+Nancy Gumanta,9415334035,2026-03-29,Schezwan Maggi,60,4,4,5,4,Must visit for students,Yes
+Akshat Kumar Angi,9221003626,2026-03-21,Cheese Burger,95,4,4,4,4,Amazing momos!,Yes
+Pratiksha Saini,8698231132,2026-03-30,Aloo Pyaz Paratha,60,5,5,5,5,Best cafe near campus,Yes
+Sahil Narang,9685863473,2026-03-27,Chicken Burger,80,5,5,5,5,Loved the noodles,Yes
+Rohan Negi,7252462441,2026-03-26,Schezwan Noodles,90,3,4,4,3,Takes time but okay,Yes
+Ansh Agrawal,9537415205,2026-03-29,Egg Maggi,90,4,5,3,4,Affordable and delicious,Yes
+Abhinav Patel,9542035886,2026-03-18,Egg Maggi,100,3,3,3,4,Nothing special but good enough,No
+Kanak Saiwal,9563121477,2026-03-29,Schezwan Fried Rice,120,5,5,5,5,Amazing momos!,Yes
+Prachi Padodara,7396637649,2026-03-26,Egg Roll,120,1,1,1,2,Taste was off today,No
+Krish Behl,9771367643,2026-03-29,Coffee,30,4,4,3,5,Must visit for students,Yes
+Ashutosh Sahu,9519736572,2026-03-17,Egg Noodles,90,5,5,5,4,Affordable and delicious,Yes
+Lalit Chaudhary,7771510041,2026-03-22,Paneer Momos,130,5,4,5,5,Amazing momos!,Yes
+Nandini Gulati,9285563727,2026-03-25,Chicken Roll,80,4,4,3,3,Fresh food every time,Yes
+Gaurav Bisht,8719832887,2026-03-23,Simple Maggi,100,5,5,4,5,Fresh food every time,Yes
+Vidhiti Gaur,7038609087,2026-03-27,Schezwan Maggi,60,3,3,4,3,Average experience,Yes
+Vinayak Srivastava,7545594597,2026-03-22,Single Egg Oats,90,5,5,4,5,Will come again,Yes
+Sonakshi Kundu,7356843172,2026-03-18,Schezwan Fried Rice,90,3,2,4,4,Nothing special but good enough,Yes
+Dhiren Batra,9842787299,2026-03-25,Paneer & Cheese Combo,170,4,3,4,5,Cozy place to hang out,Yes
+Rinki Aggarwal,9148250360,2026-03-27,Egg Maggi,75,5,5,4,5,Will come again,Yes
+Adwita .,8968812137,2026-03-22,Paneer Momos,140,3,3,4,3,Okay for the price,No
+Rimani Singhal,7050603163,2026-03-17,Schezwan Maggi,60,3,3,3,2,Average experience,Yes
+Ishika Garg,9297775215,2026-03-30,Schezwan Noodles,120,5,5,5,5,Affordable and delicious,Yes
+Shikhar Singh,7211049999,2026-03-23,Rajma Chawal,150,5,5,5,4,Great portions,Yes
+Archit Singh,9850181935,2026-03-30,Chicken Momos,95,4,5,4,4,Cozy place to hang out,Yes
+Tanisha Kathpal,8728024248,2026-03-24,Chicken Noodles,140,5,5,4,5,Will come again,Yes
+Mihir Kumar Batar,9525492573,2026-03-18,Veg Momos,90,4,3,4,5,Best cafe near campus,Yes
+Mohammad Tufail,8784252420,2026-03-23,Paneer Butter Masala,145,3,3,4,3,Food was alright,Yes
+Devanshi Jain,9946553958,2026-03-22,Mango Shake,100,4,5,4,5,Really tasty food,Yes
+Chaitanya Sethi,9991178885,2026-03-27,Bread Butter,60,3,4,3,2,Food was alright,Yes
+Arnav Mehta,8156020613,2026-03-31,Chicken Maggi,130,5,5,5,5,Really tasty food,Yes
+Khushi Vishwakarma,8195125977,2026-03-30,Black Tea,15,4,4,5,5,Really tasty food,Yes
+Prasuk Gupta,9577834855,2026-03-24,Schezwan Chicken Fried Rice,120,4,3,3,4,Cozy place to hang out,Yes
+Palak Agarwal,7643704923,2026-03-28,Schezwan Fried Rice,150,4,5,5,4,Best cafe near campus,Yes
+Karnika Agarwal,9922388090,2026-03-19,Aloo Pyaz Paratha,110,5,5,5,5,Value for money,Yes
+Suraj Singh,8547135391,2026-03-23,Veg Momos,75,3,4,2,2,Okay for the price,No
+Anant Pundir,8810475894,2026-03-19,Chicken Curry,160,4,4,3,4,Great portions,Yes
+Kanishk Vikram Singh,7827558317,2026-03-28,Egg Curry,90,4,4,3,4,Best maggi near UPES,Yes
+Arnav Patel,9531687165,2026-03-25,Egg Maggi,60,4,4,4,3,Will come again,Yes
+Anchal Rastogi,8484045292,2026-03-27,Chicken Noodles,125,1,1,1,1,Food was cold,No
+Chhavi Chauhan,8585283645,2026-03-21,Chicken Noodles,110,5,4,5,4,Cozy place to hang out,Yes
+Ishvajeet Singh,7725015458,2026-03-26,Chicken Burger,110,5,5,5,4,Great portions,No
+Abhinav Bhidyan,9830005727,2026-03-29,Chicken Curry,130,4,3,3,3,Fresh food every time,Yes
+Tejal Singh,7014835614,2026-03-31,Lassi,110,5,5,5,5,Chicken momos are a must try,Yes
+Divyanshu Singh,9188183110,2026-03-25,Chicken Cheese Burger,160,5,5,5,5,Amazing momos!,Yes
+Yaman Varshney,9829876811,2026-03-29,Egg Maggi,90,5,4,4,5,Will come again,Yes
+Mannat .,8527105448,2026-03-24,Egg Roll,75,3,4,2,3,Decent food,Yes
+Vansh Bhatt,8851373735,2026-03-24,Paneer Momos,80,4,5,3,4,Really tasty food,Yes
+Anuj Negi,9115354599,2026-03-23,Chicken Curry,170,4,5,4,4,Must visit for students,Yes
+Kushagra Agarwal,9038195995,2026-03-30,Butter Maggi,80,4,5,4,4,Really tasty food,Yes
+Krish Raj,8199514287,2026-03-28,Egg Omelette,40,5,4,5,4,Best cafe near campus,Yes
+Praanjal Jain,8757469942,2026-03-26,Veg Momos,110,5,5,5,5,Fresh food every time,Yes
+Mrutyunjaya Gouda,9864543049,2026-03-21,Chicken Maggi,130,5,5,5,4,Great portions,Yes
+Aayush Kumar,9230743797,2026-03-22,Egg Omelette,100,4,4,4,4,Chicken momos are a must try,Yes
+Tilak Yadav,8131810617,2026-03-30,Chicken Momos,120,3,2,4,3,Could be better,Yes
+Chaitanya Agarwal,9665337219,2026-03-20,Schezwan Chicken Fried Rice,150,5,5,4,4,Amazing momos!,Yes
+Sakshi Bhatt,9534073380,2026-03-30,Schezwan Maggi,75,5,5,4,4,Cozy place to hang out,Yes
+Anshika Tomar,7865259205,2026-03-31,Chicken Maggi,140,3,3,3,4,Could be better,No
+Akshita Goyal,8145810056,2026-03-18,Paneer & Cheese Combo,170,5,5,4,5,Chicken momos are a must try,Yes
+Kushal Singhal,8924508349,2026-03-21,Veg Burger,60,5,5,5,4,Will come again,Yes
+Pranjal Goyal,9315197528,2026-03-31,Aloo Pyaz Paratha,60,4,4,5,5,Great portions,Yes
+Chirag Gaba,8039854548,2026-03-24,Egg Noodles,90,4,3,3,3,Amazing momos!,Yes
+Anshul Rathour,7771780854,2026-03-20,Aloo Tikki Burger,90,4,5,3,4,Loved the noodles,Yes
+Sumit Kumar,9050962024,2026-03-29,Chicken Maggi,140,2,2,2,3,Not worth the wait,Yes
+Cheena Khandelwal,8339920292,2026-03-24,Cold Coffee,60,4,3,5,3,Really tasty food,Yes
+Kashyap Narayan,9598588154,2026-03-26,Chicken Maggi,110,5,5,5,4,Affordable and delicious,No
+Rahul Kumar,7763481198,2026-03-26,Schezwan Chicken Fried Rice,120,1,2,1,1,Too crowded,No
+Manan Shukla,7847393469,2026-03-27,Veg Momos,120,4,5,3,4,Cozy place to hang out,Yes
+Bhavya Mittal,9847463522,2026-03-23,Schezwan Noodles,140,4,4,3,3,Will come again,Yes
+Divyansh Rajput,9096098221,2026-03-22,Bread Butter,80,4,4,5,4,Fresh food every time,Yes
+Aryan Dharoch,7563643924,2026-03-17,Aloo Pyaz Paratha,75,5,5,5,4,Amazing momos!,Yes
+Srishti Mishra,7054446182,2026-03-24,Grilled Sandwich,85,4,3,3,4,Loved the noodles,Yes
+Shashwat Kashyap,9525480907,2026-03-30,Schezwan Chicken Noodles,120,4,4,5,5,Must visit for students,No
+Priyanshu Kumar,9533966966,2026-03-22,Chicken Curry,130,5,5,5,5,Chicken momos are a must try,Yes
+Abhay Kumar Kashyap,9645630292,2026-03-19,Egg Maggi,110,4,4,5,4,Value for money,Yes
+Tanvi Vitankar,8824549543,2026-03-24,Chicken Cheese Burger,140,3,3,3,3,Okay for the price,Yes
+Akash Kukreti,9468326160,2026-03-20,Chicken Fried Rice,170,4,4,4,4,Will come again,Yes
+Ansh Saini,9052101056,2026-03-22,Simple Maggi,100,3,2,3,3,Takes time but okay,Yes
+Rishika Kanyal,8591363974,2026-03-29,Chicken Fried Rice,140,3,3,3,3,Food was alright,No
+Vansh Thakral,7525521714,2026-03-21,Paneer Momos,120,4,4,3,3,Best cafe near campus,Yes
+Ada Jagdhari,9387388337,2026-03-22,Chicken Burger,140,4,3,3,5,Amazing momos!,Yes
+Sampada Bhardwaj,7744188276,2026-03-21,Veg Noodles,130,5,5,5,5,Cozy place to hang out,Yes
+Akshit Singh,8868526649,2026-03-31,Double Egg Oats,50,4,4,4,3,Affordable and delicious,Yes
+Akshat Jain,7779782527,2026-03-26,Egg Maggi,75,4,4,3,4,Fresh food every time,Yes
+Ishita Garg,7036445607,2026-03-28,Paneer Momos,80,4,4,4,4,Loved the noodles,Yes
+Anuj -,9167887757,2026-03-31,Veg Sandwich,120,1,2,2,2,Taste was off today,No
+Ambrish Chaurasiya,9899152472,2026-03-21,Veg Sandwich,90,5,5,4,5,Value for money,Yes
+Rishu Raj,7893638503,2026-03-25,Dal Tadka,80,3,3,3,4,Okay for the price,Yes
+Prakhar Pranjay,9599038359,2026-03-17,Schezwan Noodles,120,5,5,5,4,Chicken momos are a must try,Yes
+Yuvraj Pratap Singh,8850308572,2026-03-25,Single Egg Oats,60,3,3,4,3,Decent food,No
+Vineet Kumar,7551511484,2026-03-20,Paneer Butter Masala,130,4,5,3,4,Chicken momos are a must try,Yes
+Yash Tyagi,8653779528,2026-03-18,Veg Fried Rice,80,2,2,2,1,Too crowded,Yes
+Kartik Dua,9449682169,2026-03-20,Chicken Sandwich,110,5,5,5,4,Best cafe near campus,Yes
+Vijay Mishra,9827084279,2026-03-28,Chicken Sandwich,95,4,5,5,5,Loved the noodles,Yes
+Niharika Tyagi,7766431351,2026-03-23,Cold Coffee,100,4,5,4,3,Best cafe near campus,Yes
+Gaurav Singh,9333357554,2026-03-24,Veg Noodles,95,2,2,2,2,Too crowded,No
+Gaurav Singh,9286384014,2026-03-25,Schezwan Noodles,140,5,5,5,4,Best cafe near campus,Yes
+Subhadeep Ghosh,9764502486,2026-03-29,Cold Coffee,90,3,3,4,2,Takes time but okay,Yes
+Akshaj Jain,9810054484,2026-03-20,Egg Noodles,120,5,5,5,4,Value for money,No
+Aadit Gulati,9748508907,2026-03-28,Paneer Momos,130,3,3,2,4,Food was alright,No
+Aditya Khatri,8167698610,2026-03-24,Schezwan Chicken Fried Rice,135,3,3,4,4,Takes time but okay,No
+Shikhar Singh,9691424737,2026-03-27,Rajma Chawal,90,1,1,1,2,Food was cold,No
+Nakul Yadav,9572409658,2026-03-28,Schezwan Maggi,60,4,5,4,4,Chicken momos are a must try,Yes
+Shashvat Saini,8469345683,2026-03-24,Schezwan Chicken Fried Rice,160,4,5,3,3,Best maggi near UPES,Yes
+Angel Kwatra,8178608612,2026-03-24,Veg Momos,90,2,1,2,2,Food was cold,No
+Animesh Gupta,8032775593,2026-03-29,Butter Maggi,90,5,5,5,5,Great portions,Yes
+Harsh Singhal,7448089166,2026-03-17,Club Sandwich,90,4,3,4,5,Will come again,Yes
+Krishna Kumar Maurya,7599100953,2026-03-18,Chicken Momos,80,4,4,3,3,Will come again,Yes
+Aniket Kiran,9254988206,2026-03-21,Schezwan Fried Rice,90,4,4,4,4,Loved the noodles,Yes
+Lakshya Kanjani,7441523529,2026-03-20,Mango Shake,70,4,3,5,3,Will come again,Yes
+Devansh Singh Rawat,9740150759,2026-03-23,Aloo Tikki Burger,80,4,5,3,4,Chicken momos are a must try,Yes
+Vaibhav Singh,7729777514,2026-03-28,Veg Burger,60,3,4,4,4,Average experience,Yes
+Devang Khandelwal,9516202700,2026-03-20,Veg Burger,75,3,3,3,3,Food was alright,Yes
+Arsh Gupta,8173771720,2026-03-21,Schezwan Noodles,140,5,4,5,5,Loved the noodles,Yes
+Ojasv Bansal,9219774839,2026-03-27,Veg Noodles,80,5,5,5,5,Affordable and delicious,Yes
+Divyansh Rana,8265625330,2026-03-26,Tea,30,4,4,4,4,Chicken momos are a must try,Yes
+Sarthak Rawat,9736096655,2026-03-22,Tea,55,3,4,3,4,Takes time but okay,Yes
+Himanshu Baghel,9376354180,2026-03-24,Chocolate Shake,80,4,4,5,5,Value for money,Yes
+Yash Srivastava,9442747037,2026-03-25,Dal Tadka,110,4,4,4,5,Best cafe near campus,Yes
+Vansh Bhatia,9998054615,2026-03-25,Schezwan Fried Rice,140,1,1,1,2,Food was cold,No
+Pravesh Kumar,7724305904,2026-03-22,Chicken Fried Rice,170,3,3,3,3,Could be better,No
+Aadyant Gupta,8539372360,2026-03-23,Tea,15,5,5,5,5,Fresh food every time,Yes
+Nipun Agrawal,9679519112,2026-03-28,Chicken Maggi,140,4,3,5,4,Great portions,Yes
+Aksh Tyagi,8216740197,2026-03-25,Veg Burger,75,1,1,2,1,Food was cold,No
+Hiten Gupta,9843446826,2026-03-22,Chicken Cheese Burger,100,3,3,3,4,Could be better,No
+Smriti Walia,8871265269,2026-03-22,Chicken Curry,145,3,4,4,2,Nothing special but good enough,Yes
+Tanu Sharma,7372363359,2026-03-28,Chicken Noodles,170,5,5,4,5,Must visit for students,Yes
+Anchita Sharma,7285017682,2026-03-24,Schezwan Noodles,105,1,1,1,1,Service is slow,No
+Siddharth Negi,9452587010,2026-03-21,Veg Momos,60,2,3,1,2,Food was cold,No
+Siddarth Valasubramanian,8492228802,2026-03-21,Simple Maggi,70,5,4,5,5,Best maggi near UPES,Yes
+Yadvi Aggarwal,7567276174,2026-03-21,Chicken Roll,80,3,4,3,4,Okay for the price,Yes
+Dhruv Thakur,9869849511,2026-03-20,Egg Fried Rice,90,4,4,4,4,Affordable and delicious,Yes
+Vasu Dev Saini,8973709724,2026-03-18,Schezwan Chicken Fried Rice,120,3,2,3,3,Nothing special but good enough,No
+Aditya Chandel,8444788100,2026-03-28,Veg Noodles,80,2,2,2,1,Taste was off today,No
+Ayush Bajpai,8195585469,2026-03-20,Simple Maggi,40,3,3,3,3,Food was alright,Yes
+Utkarsh Saroha,8779967676,2026-03-22,Chicken Roll,80,5,4,4,4,Value for money,Yes
+Pranav R Nair,7694120751,2026-03-18,Chicken Roll,110,5,5,5,5,Will come again,No
+Anshika Agarwal,8146855845,2026-03-28,Black Tea,15,5,5,4,5,Chicken momos are a must try,Yes
+Kashish Rathour,8420399639,2026-03-25,Schezwan Noodles,90,4,4,3,4,Will come again,Yes
+Tushar Kumar,9941473195,2026-03-29,Chicken Momos,130,5,4,5,4,Really tasty food,Yes
+Vartika Pandey,8755076693,2026-03-28,Schezwan Fried Rice,105,3,4,3,2,Okay for the price,No
+Umesh Mamgai,9582498004,2026-03-19,Cheese Burger,110,4,5,4,4,Chicken momos are a must try,Yes
+Yash Aggarwal,7428572252,2026-03-20,Mix Paratha,70,5,5,5,4,Fresh food every time,Yes
+Prekshit Jain,9941039390,2026-03-20,Egg Maggi,60,1,1,1,1,Not worth the wait,No
+Aakriti Dhawan,9330509175,2026-03-28,Egg Roll,60,2,1,3,1,Too crowded,No
