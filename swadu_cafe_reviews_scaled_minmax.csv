@@ -1,0 +1,301 @@
+student_name,phone_number,visit_date,item_ordered,bill_amount_inr,overall_rating,food_quality,value_for_money,service_speed,review_comment,would_recommend,day_of_week,week_number,day_of_month,service_quality_score
+Rishabh Bhardwaj,8813356886,2026-03-28,Schezwan Noodles,0.4838709677419355,0.5,0.5,0.75,0.5,Food was alright,0,Saturday,13,28,0.5833333333333334
+Pulkit Jain,8742868828,2026-03-20,Veg Sandwich,0.3870967741935484,0.5,0.25,0.25,0.5,Okay for the price,0,Friday,12,20,0.33333333333333337
+Akshat Pareek,8328728463,2026-03-18,Chicken Burger,0.5161290322580645,0.5,0.25,0.25,0.25,Takes time but okay,1,Wednesday,12,18,0.25
+Aniruddh Vijayvargia,8783197857,2026-03-23,Butter Maggi,0.4193548387096774,0.25,0.25,0.25,0.25,Not worth the wait,0,Monday,13,23,0.25
+Het Mehta,7489254563,2026-03-23,Chicken Momos,0.6774193548387096,0.5,0.5,0.5,0.5,Could be better,1,Monday,13,23,0.5
+Rudraksh Agrawal,8514265799,2026-03-22,Chicken Momos,0.8064516129032258,0.75,1.0,1.0,0.75,Chicken momos are a must try,1,Sunday,12,22,0.9166666666666667
+Abhyam Mathur,9522575562,2026-03-25,Veg Roll,0.3870967741935484,0.5,0.75,0.5,0.5,Nothing special but good enough,0,Wednesday,13,25,0.5833333333333334
+Vedika Garg,8141227216,2026-03-24,Chocolate Shake,0.4193548387096774,0.75,0.75,0.75,0.75,Must visit for students,1,Tuesday,13,24,0.75
+Yashvardhan Rawat,7590801586,2026-03-23,Butter Maggi,0.4838709677419355,0.75,0.75,0.75,0.75,Best cafe near campus,1,Monday,13,23,0.75
+Vaibhav Singh,9585329037,2026-03-17,Veg Burger,0.29032258064516125,1.0,1.0,1.0,1.0,Loved the noodles,1,Tuesday,12,17,1.0
+Somansh Goel,7797226012,2026-03-20,Double Egg Oats,0.32258064516129037,0.0,0.0,0.0,0.25,Food was cold,0,Friday,12,20,0.08333333333333331
+Shagun Kimothi,7066306997,2026-03-30,Grilled Sandwich,0.3548387096774194,1.0,1.0,1.0,1.0,Loved the noodles,1,Monday,14,30,1.0
+Soumya Jain,8370291817,2026-03-23,Coffee,0.0967741935483871,0.75,0.75,0.5,1.0,Really tasty food,1,Monday,13,23,0.75
+Priyam Paliwal,9647338124,2026-03-23,Mix Paratha,0.7419354838709677,0.25,0.25,0.5,0.0,Could improve quality,1,Monday,13,23,0.25
+Satyam Khandkeshar,7731429110,2026-03-31,Paneer Momos,0.7419354838709677,1.0,1.0,1.0,0.75,Must visit for students,1,Tuesday,14,31,0.9166666666666667
+Aarsh Bharti,8555667651,2026-03-29,Paneer Momos,0.6129032258064516,1.0,1.0,0.75,0.75,Amazing momos!,0,Sunday,13,29,0.8333333333333333
+Saumya Ranga,8730868105,2026-03-26,Egg Noodles,0.5806451612903225,0.25,0.25,0.0,0.25,Taste was off today,0,Thursday,13,26,0.16666666666666669
+Srishti Batham,8155176955,2026-03-28,Schezwan Fried Rice,0.4838709677419355,0.5,0.75,0.5,0.75,Nothing special but good enough,0,Saturday,13,28,0.6666666666666666
+Disha Rastogi,8722448136,2026-03-17,Veg Fried Rice,0.4193548387096774,1.0,1.0,1.0,0.75,Value for money,1,Tuesday,12,17,0.9166666666666667
+Nitin Kumai,9322981052,2026-03-30,Veg Noodles,0.4193548387096774,1.0,0.75,1.0,1.0,Must visit for students,1,Monday,14,30,0.9166666666666667
+Tia Golyan,9056164955,2026-03-31,Butter Maggi,0.32258064516129037,0.5,0.75,0.75,0.25,Decent food,1,Tuesday,14,31,0.5833333333333334
+Akshat Agarwal,9445503389,2026-03-29,Chicken Momos,0.6774193548387096,0.5,0.5,0.25,0.75,Decent food,1,Sunday,13,29,0.5
+Saumya Saini,8871662963,2026-03-26,Veg Noodles,0.6129032258064516,0.75,1.0,0.75,0.75,Chicken momos are a must try,1,Thursday,13,26,0.8333333333333333
+Nehal Narang,7026753883,2026-03-23,Schezwan Noodles,0.4838709677419355,0.75,0.75,1.0,0.5,Must visit for students,1,Monday,13,23,0.75
+Manan Soni,9320576383,2026-03-24,Egg Fried Rice,0.8709677419354839,0.75,0.75,0.75,0.75,Best maggi near UPES,1,Tuesday,13,24,0.75
+Naman Chanana,9849349722,2026-03-17,Chicken Cheese Burger,0.8064516129032258,0.75,0.5,0.75,0.5,Value for money,1,Tuesday,12,17,0.5833333333333334
+Eshansh Verma,9258537831,2026-03-22,Mix Paratha,0.5483870967741935,0.75,0.75,0.75,0.75,Cozy place to hang out,1,Sunday,12,22,0.75
+Harvinder Kaur,9735808537,2026-03-21,Schezwan Fried Rice,0.6774193548387096,1.0,1.0,1.0,1.0,Fresh food every time,0,Saturday,12,21,1.0
+Aahana Mittal,9816150444,2026-03-29,Simple Maggi,0.25806451612903225,0.0,0.0,0.25,0.25,Too crowded,0,Sunday,13,29,0.16666666666666669
+Aditya Sisodia,8348840994,2026-03-23,Chicken Roll,0.4193548387096774,0.5,0.5,0.5,0.5,Decent food,1,Monday,13,23,0.5
+Garvit Choudhary,7441244663,2026-03-30,Butter Maggi,0.22580645161290322,1.0,0.75,1.0,1.0,Amazing momos!,0,Monday,14,30,0.9166666666666667
+Vanshika Munjal,8761019678,2026-03-31,Paneer Momos,0.6774193548387096,1.0,1.0,0.75,1.0,Affordable and delicious,1,Tuesday,14,31,0.9166666666666667
+Vanshika Trikha,8770855700,2026-03-30,Veg Roll,0.29032258064516125,0.75,1.0,0.5,0.75,Must visit for students,1,Monday,14,30,0.75
+Vaani Jindal,9131831063,2026-03-23,Veg Sandwich,0.29032258064516125,0.75,0.75,0.5,0.5,Will come again,1,Monday,13,23,0.5833333333333334
+Saksham Bhardwaj,9157683626,2026-03-25,Chicken Sandwich,0.4193548387096774,0.25,0.0,0.25,0.25,Too crowded,0,Wednesday,13,25,0.16666666666666669
+Daksh Mehrotra,8199949389,2026-03-28,Tea,0.0,0.75,0.75,0.75,0.5,Will come again,1,Saturday,13,28,0.6666666666666666
+Mehir Saxena,8796977837,2026-03-28,Egg Noodles,0.8064516129032258,0.75,0.5,1.0,0.5,Really tasty food,1,Saturday,13,28,0.6666666666666666
+Somya Vats,9891756179,2026-03-25,Veg Momos,0.5483870967741935,0.5,0.75,0.5,0.5,Average experience,1,Wednesday,13,25,0.5833333333333334
+Parul Padhee,8981691040,2026-03-29,Schezwan Maggi,0.3870967741935484,0.5,0.25,0.75,0.25,Decent food,0,Sunday,13,29,0.41666666666666663
+Divyanshu Dhyani,8131931511,2026-03-26,Veg Fried Rice,0.4193548387096774,0.75,0.75,0.5,0.75,Must visit for students,1,Thursday,13,26,0.6666666666666666
+Bhavika Kanda,8260929647,2026-03-31,Veg Momos,0.3870967741935484,0.0,0.0,0.25,0.0,Too crowded,0,Tuesday,14,31,0.08333333333333331
+Harshit Kumar,8795899313,2026-03-20,Chicken Fried Rice,0.7096774193548386,0.75,0.75,1.0,0.5,Best cafe near campus,1,Friday,12,20,0.75
+Shaurya Pratap Singh,9839476249,2026-03-24,Chicken Roll,0.4193548387096774,0.5,0.5,0.75,0.5,Could be better,1,Tuesday,13,24,0.5833333333333334
+Devansh Saini,9517507864,2026-03-20,Dal Tadka,0.5161290322580645,0.75,1.0,1.0,0.5,Best cafe near campus,1,Friday,12,20,0.8333333333333333
+Saksham Raj,8314308421,2026-03-21,Bread Butter,0.0967741935483871,0.5,0.5,0.75,0.75,Food was alright,0,Saturday,12,21,0.6666666666666666
+Bhawani Singh,9563843426,2026-03-23,Chicken Maggi,0.6129032258064516,1.0,0.75,1.0,1.0,Will come again,1,Monday,13,23,0.9166666666666667
+Vaachi Gupta,8718883684,2026-03-24,Egg Noodles,0.6774193548387096,0.75,0.5,0.5,1.0,Best cafe near campus,1,Tuesday,13,24,0.6666666666666666
+Aryan Sharma,8186125617,2026-03-17,Schezwan Fried Rice,0.4838709677419355,1.0,1.0,0.75,1.0,Affordable and delicious,1,Tuesday,12,17,0.9166666666666667
+Vansh Shah,9538538251,2026-03-23,Schezwan Chicken Fried Rice,0.6774193548387096,1.0,1.0,1.0,0.75,Cozy place to hang out,1,Monday,13,23,0.9166666666666667
+Aryan Gupta,7663100814,2026-03-22,Paneer Momos,0.6129032258064516,0.75,0.75,0.75,0.75,Cozy place to hang out,1,Sunday,12,22,0.75
+Dev Batra,8229175900,2026-03-27,Chicken Sandwich,0.5161290322580645,0.25,0.25,0.5,0.5,Service is slow,0,Friday,13,27,0.41666666666666663
+Vikash Kumar,9528740864,2026-03-27,Cheese Burger,0.7419354838709677,0.75,0.75,0.75,0.75,Value for money,1,Friday,13,27,0.75
+Vishesh Singhal,8185345555,2026-03-29,Veg Sandwich,0.4838709677419355,0.75,0.5,0.5,1.0,Value for money,1,Sunday,13,29,0.6666666666666666
+Mahika Sharma,7045264581,2026-03-23,Chicken Curry,0.7419354838709677,1.0,1.0,0.75,1.0,Fresh food every time,1,Monday,13,23,0.9166666666666667
+Sanya Agarwal,9667503414,2026-03-28,Butter Maggi,0.22580645161290322,0.75,0.75,0.75,0.5,Affordable and delicious,1,Saturday,13,28,0.6666666666666666
+Siddhant Semwal,9663606628,2026-03-19,Paneer Butter Masala,0.9354838709677419,0.5,0.5,0.5,0.25,Okay for the price,1,Thursday,12,19,0.41666666666666663
+Diksha Gupta,9139436733,2026-03-30,Egg Roll,0.29032258064516125,0.75,0.75,0.5,0.75,Best cafe near campus,1,Monday,14,30,0.6666666666666666
+Abhinav Sharma,7378387461,2026-03-24,Paneer Momos,0.6129032258064516,0.75,0.5,0.75,0.75,Loved the noodles,1,Tuesday,13,24,0.6666666666666666
+Kshitij Amrit,7622201654,2026-03-31,Chicken Roll,0.8064516129032258,0.75,0.5,0.5,1.0,Best cafe near campus,1,Tuesday,14,31,0.6666666666666666
+Ansh Shukla,9924716857,2026-03-19,Egg Noodles,0.6774193548387096,0.75,0.75,0.75,1.0,Chicken momos are a must try,1,Thursday,12,19,0.8333333333333333
+Aditya Agarwal,9994214382,2026-03-26,Schezwan Noodles,0.4838709677419355,0.75,0.5,0.75,0.75,Fresh food every time,1,Thursday,13,26,0.6666666666666666
+Sanjhi Pareek,8966661351,2026-03-25,Veg Noodles,0.6129032258064516,1.0,1.0,1.0,0.75,Great portions,1,Wednesday,13,25,0.9166666666666667
+Abhas Agarwal,9418526544,2026-03-17,Coffee,0.19354838709677422,0.75,0.75,0.75,1.0,Affordable and delicious,1,Tuesday,12,17,0.8333333333333333
+Ahmad Shadan Taiyabi,9361220073,2026-03-31,Chicken Noodles,0.7096774193548386,0.5,0.5,0.5,0.5,Nothing special but good enough,1,Tuesday,14,31,0.5
+Kanika Chaudhary,9472820592,2026-03-23,Veg Noodles,0.8064516129032258,0.25,0.25,0.0,0.5,Not worth the wait,0,Monday,13,23,0.25
+Abhay Chaudhary,7243744231,2026-03-26,Schezwan Chicken Fried Rice,0.6774193548387096,0.5,0.5,0.25,0.5,Average experience,0,Thursday,13,26,0.41666666666666663
+Priyanshi Singhi,9811540956,2026-03-26,Chicken Momos,0.8064516129032258,0.5,0.5,0.5,0.5,Could be better,1,Thursday,13,26,0.5
+Nivedit Joshi,8882070937,2026-03-27,Tea,0.32258064516129037,0.5,0.5,0.5,0.25,Nothing special but good enough,1,Friday,13,27,0.41666666666666663
+Mann Rana,8796028436,2026-03-17,Egg Roll,0.29032258064516125,0.5,0.5,0.5,0.5,Food was alright,1,Tuesday,12,17,0.5
+Shubh Bhateja,7824972279,2026-03-18,Club Sandwich,0.4838709677419355,0.75,0.75,0.75,0.75,Will come again,1,Wednesday,12,18,0.75
+Kartiken Sharma,9968353204,2026-03-27,Cheese Burger,0.4193548387096774,0.5,0.5,0.5,0.5,Food was alright,0,Friday,13,27,0.5
+Sarthak Jakhmola,8970897765,2026-03-23,Mix Paratha,0.3548387096774194,1.0,1.0,1.0,0.75,Must visit for students,1,Monday,13,23,0.9166666666666667
+Riya Joshi,7745351479,2026-03-19,Egg Omelette,0.16129032258064516,0.25,0.25,0.5,0.5,Not worth the wait,0,Thursday,12,19,0.41666666666666663
+Sumit Malhotra,7533978249,2026-03-30,Black Tea,0.19354838709677422,0.75,0.75,0.5,1.0,Great portions,1,Monday,14,30,0.75
+Abhas Jaiswal,7524282218,2026-03-24,Veg Burger,0.29032258064516125,0.75,0.5,0.75,0.5,Must visit for students,1,Tuesday,13,24,0.5833333333333334
+Prachi Agarwalla,9795758349,2026-03-19,Chicken Burger,0.4193548387096774,1.0,1.0,0.75,0.75,Affordable and delicious,1,Thursday,12,19,0.8333333333333333
+Khushi Malik,7591734598,2026-03-17,Cheese Burger,0.7419354838709677,0.5,0.5,0.25,0.25,Nothing special but good enough,0,Tuesday,12,17,0.33333333333333337
+Harshil Mittal,7730513739,2026-03-21,Egg Roll,0.29032258064516125,0.75,0.5,1.0,0.75,Amazing momos!,1,Saturday,12,21,0.75
+Reet Varshney,9131682744,2026-03-23,Chicken Noodles,0.8709677419354839,1.0,1.0,0.75,1.0,Affordable and delicious,1,Monday,13,23,0.9166666666666667
+Manan Nasa,7081182864,2026-03-22,Veg Momos,0.29032258064516125,1.0,1.0,1.0,1.0,Best maggi near UPES,1,Sunday,12,22,1.0
+Aaditya Raj Dixit,7790388981,2026-03-20,Chocolate Shake,0.4193548387096774,1.0,1.0,1.0,0.75,Best cafe near campus,1,Friday,12,20,0.9166666666666667
+Aman Rathore,9575579548,2026-03-24,Egg Maggi,0.4838709677419355,0.5,0.5,0.5,0.5,Could be better,0,Tuesday,13,24,0.5
+Suryansh Chauhan,9525014631,2026-03-22,Chicken Noodles,0.8064516129032258,0.5,0.25,0.5,0.5,Average experience,0,Sunday,12,22,0.41666666666666663
+Mradul Lakhotiya,9151273847,2026-03-22,Veg Roll,0.6129032258064516,1.0,0.75,0.75,1.0,Cozy place to hang out,1,Sunday,12,22,0.8333333333333333
+Mihika .,8117774584,2026-03-29,Egg Noodles,0.7419354838709677,1.0,1.0,1.0,1.0,Loved the noodles,1,Sunday,13,29,1.0
+Manan Marwah,8186149359,2026-03-31,Egg Noodles,0.7419354838709677,0.75,0.75,0.75,0.5,Must visit for students,1,Tuesday,14,31,0.6666666666666666
+Vansh Nathwani,7421496211,2026-03-23,Chicken Burger,0.4193548387096774,0.75,0.75,0.5,0.75,Cozy place to hang out,1,Monday,13,23,0.6666666666666666
+Shivansh Soni,7619289546,2026-03-21,Egg Maggi,0.29032258064516125,0.5,0.5,0.5,0.5,Decent food,1,Saturday,12,21,0.5
+Manasvi Soni,7026879290,2026-03-29,Lassi,0.4838709677419355,1.0,1.0,0.75,1.0,Value for money,1,Sunday,13,29,0.9166666666666667
+Anuja Kotnala,7398550256,2026-03-30,Egg Fried Rice,0.7419354838709677,0.5,0.75,0.25,0.5,Average experience,0,Monday,14,30,0.5
+Rohan Singh,8083793389,2026-03-23,Veg Momos,0.6774193548387096,0.75,0.75,0.75,0.75,Value for money,1,Monday,13,23,0.75
+Abhinav Singla,8945575298,2026-03-21,Veg Burger,0.3870967741935484,0.75,0.75,0.5,1.0,Chicken momos are a must try,1,Saturday,12,21,0.75
+Aryan Kumar,7291415657,2026-03-30,Cheese Burger,0.4193548387096774,0.75,0.75,0.75,0.5,Best cafe near campus,1,Monday,14,30,0.6666666666666666
+Maahi Agarwal,8538427073,2026-03-18,Schezwan Chicken Fried Rice,0.9354838709677419,0.5,0.5,0.5,0.25,Average experience,1,Wednesday,12,18,0.41666666666666663
+Sneha Chaudhary,7036998038,2026-03-24,Cheese Burger,0.4193548387096774,0.5,0.5,0.75,0.5,Decent food,0,Tuesday,13,24,0.5833333333333334
+Arshdeep Garg,9763551839,2026-03-17,Chicken Fried Rice,0.9999999999999999,0.75,0.5,0.5,0.75,Great portions,1,Tuesday,12,17,0.5833333333333334
+Abhishek Saklani,9168800797,2026-03-28,Schezwan Fried Rice,0.8064516129032258,0.75,1.0,0.5,0.75,Will come again,1,Saturday,13,28,0.75
+Charvie Ganjoo,7270597444,2026-03-25,Veg Fried Rice,0.5161290322580645,0.75,0.5,0.5,0.5,Best maggi near UPES,1,Wednesday,13,25,0.5
+Cheshtaa Khanna,8843273328,2026-03-17,Double Egg Oats,0.4838709677419355,0.5,0.75,0.5,0.25,Nothing special but good enough,1,Tuesday,12,17,0.5
+Mohd Anas,8318593410,2026-03-22,Veg Momos,0.5483870967741935,0.75,0.75,0.75,1.0,Will come again,1,Sunday,12,22,0.8333333333333333
+Ayush Gupta,7812823170,2026-03-20,Chicken Roll,0.4193548387096774,0.75,0.5,0.5,0.5,Must visit for students,1,Friday,12,20,0.5
+Aaryan Dinodia,9684346088,2026-03-27,Egg Maggi,0.6129032258064516,0.25,0.25,0.5,0.25,Service is slow,1,Friday,13,27,0.33333333333333337
+Krishnanshu Varshney,8388979095,2026-03-18,Egg Noodles,0.5806451612903225,0.75,1.0,0.5,0.5,Loved the noodles,1,Wednesday,12,18,0.6666666666666666
+Garvit Gandhi,8310965138,2026-03-29,Chicken Fried Rice,0.9354838709677419,0.5,0.5,0.5,0.5,Okay for the price,1,Sunday,13,29,0.5
+Sneha Dhir,9894705205,2026-03-27,Egg Curry,0.4838709677419355,0.25,0.25,0.25,0.0,Taste was off today,0,Friday,13,27,0.16666666666666669
+Raghav Malik,9940728046,2026-03-17,Bread Omelette,0.5483870967741935,1.0,1.0,1.0,1.0,Must visit for students,1,Tuesday,12,17,1.0
+Vedansh Yadav,9814216175,2026-03-29,Schezwan Chicken Noodles,0.6774193548387096,0.75,0.75,0.75,0.5,Best maggi near UPES,0,Sunday,13,29,0.6666666666666666
+Suyash Patnaik,7819510312,2026-03-17,Aloo Tikki Burger,0.22580645161290322,1.0,1.0,1.0,1.0,Will come again,1,Tuesday,12,17,1.0
+Priyal Sharma,7541944441,2026-03-20,Aloo Pyaz Paratha,0.6129032258064516,0.5,0.5,0.5,0.25,Decent food,1,Friday,12,20,0.41666666666666663
+Kinjal Srivastava,8799788677,2026-03-20,Egg Roll,0.29032258064516125,1.0,1.0,1.0,1.0,Cozy place to hang out,1,Friday,12,20,1.0
+Vansh Oberoi,7638754377,2026-03-30,Veg Noodles,0.4193548387096774,1.0,1.0,0.75,1.0,Loved the noodles,1,Monday,14,30,0.9166666666666667
+Anirvan Ranjan,7027758595,2026-03-17,Chicken Momos,0.8064516129032258,0.75,1.0,1.0,0.75,Must visit for students,1,Tuesday,12,17,0.9166666666666667
+Putumbaka Sravya,9787337818,2026-03-26,Rajma Chawal,0.8709677419354839,0.75,1.0,0.75,0.75,Fresh food every time,0,Thursday,13,26,0.8333333333333333
+Ritesh Bhardwaj,8042614537,2026-03-19,Tea,0.19354838709677422,0.75,0.5,1.0,0.75,Fresh food every time,1,Thursday,12,19,0.75
+Keshav Goyal,8064634663,2026-03-20,Egg Maggi,0.4838709677419355,0.75,0.75,0.75,0.75,Cozy place to hang out,1,Friday,12,20,0.75
+Jahanvi Sengar,7722660194,2026-03-19,Mango Shake,0.4516129032258064,1.0,1.0,1.0,1.0,Affordable and delicious,1,Thursday,12,19,1.0
+Deepak Singh,8798447167,2026-03-24,Tea,0.0,1.0,0.75,1.0,1.0,Cozy place to hang out,1,Tuesday,13,24,0.9166666666666667
+Anima Pandey,8557553014,2026-03-27,Paneer Momos,0.4193548387096774,1.0,1.0,1.0,1.0,Fresh food every time,1,Friday,13,27,1.0
+Rajdeep Pal,8565177213,2026-03-18,Chicken Curry,0.9354838709677419,0.5,0.75,0.25,0.5,Average experience,1,Wednesday,12,18,0.5
+Abhinav Malkoti,8217270733,2026-03-26,Schezwan Fried Rice,0.7419354838709677,1.0,0.75,0.75,1.0,Great portions,1,Thursday,13,26,0.8333333333333333
+Yashika Garg,8718135295,2026-03-20,Tea,0.25806451612903225,1.0,1.0,0.75,1.0,Best cafe near campus,1,Friday,12,20,0.9166666666666667
+Shubham Mewada,9455540424,2026-03-24,Chicken Curry,0.9999999999999999,0.5,0.5,0.25,0.25,Nothing special but good enough,1,Tuesday,13,24,0.33333333333333337
+Sneha .,8743374088,2026-03-28,Egg Noodles,0.4838709677419355,0.25,0.5,0.5,0.25,Could improve quality,0,Saturday,13,28,0.41666666666666663
+Mridula Goyal,7735529407,2026-03-21,Veg Momos,0.3870967741935484,1.0,1.0,0.75,1.0,Cozy place to hang out,1,Saturday,12,21,0.9166666666666667
+Vinayak Khandelwal,7070211891,2026-03-29,Aloo Pyaz Paratha,0.29032258064516125,0.75,1.0,1.0,0.5,Value for money,1,Sunday,13,29,0.8333333333333333
+Darpan Saini,7366623995,2026-03-22,Veg Fried Rice,0.5161290322580645,1.0,1.0,1.0,1.0,Must visit for students,1,Sunday,12,22,1.0
+Shivang Mangal,9647385696,2026-03-19,Black Tea,0.0967741935483871,0.5,0.75,0.25,0.25,Could be better,0,Thursday,12,19,0.41666666666666663
+Narind Verma,8243528453,2026-03-26,Chocolate Shake,0.7419354838709677,1.0,1.0,1.0,1.0,Value for money,1,Thursday,13,26,1.0
+Shreya Nigam,9869476001,2026-03-26,Egg Omelette,0.16129032258064516,0.5,0.5,0.5,0.25,Decent food,0,Thursday,13,26,0.41666666666666663
+Krishna Maurya,9823141087,2026-03-28,Schezwan Fried Rice,0.4838709677419355,0.5,0.75,0.5,0.5,Decent food,1,Saturday,13,28,0.5833333333333334
+Pihu Gupta,9997529405,2026-03-28,Schezwan Chicken Noodles,0.6774193548387096,0.5,0.25,0.5,0.75,Average experience,0,Saturday,13,28,0.5
+Deepanshu Joshi,7011980765,2026-03-18,Paneer & Cheese Combo,0.9354838709677419,1.0,1.0,1.0,1.0,Fresh food every time,1,Wednesday,12,18,1.0
+Atharv Deoskar,7441726318,2026-03-29,Veg Momos,0.4838709677419355,1.0,1.0,0.75,1.0,Must visit for students,1,Sunday,13,29,0.9166666666666667
+Manvendra Pratap,8964547971,2026-03-30,Chicken Noodles,0.6129032258064516,0.75,0.5,1.0,1.0,Affordable and delicious,1,Monday,14,30,0.8333333333333333
+Raj Aryan,7674606833,2026-03-19,Veg Sandwich,0.29032258064516125,0.75,0.5,1.0,1.0,Best maggi near UPES,1,Thursday,12,19,0.8333333333333333
+Suryansh Khurana,8163826716,2026-03-21,Egg Noodles,0.7419354838709677,1.0,1.0,1.0,0.75,Affordable and delicious,1,Saturday,12,21,0.9166666666666667
+Divyanshu Mishra,9932097220,2026-03-18,Schezwan Fried Rice,0.4838709677419355,0.75,0.75,0.5,0.75,Must visit for students,1,Wednesday,12,18,0.6666666666666666
+Mayank Jaiswal,9310289289,2026-03-26,Veg Burger,0.6129032258064516,1.0,1.0,1.0,0.75,Will come again,1,Thursday,13,26,0.9166666666666667
+Atharv Chandorikar,9345594951,2026-03-17,Schezwan Noodles,0.7419354838709677,0.75,0.5,0.5,1.0,Best cafe near campus,1,Tuesday,12,17,0.6666666666666666
+Chiranshu Agrawal,8248285503,2026-03-31,Grilled Sandwich,0.3548387096774194,0.75,0.75,0.5,1.0,Will come again,1,Tuesday,14,31,0.75
+Vaibhav Jain,8584593961,2026-03-21,Chicken Sandwich,0.4193548387096774,0.75,0.75,0.75,0.75,Best maggi near UPES,1,Saturday,12,21,0.75
+Sulabh Gupta,7630776478,2026-03-26,Bread Omelette,0.6129032258064516,0.75,0.75,0.75,1.0,Must visit for students,1,Thursday,13,26,0.8333333333333333
+Hemang Singh,7749823450,2026-03-27,Chicken Fried Rice,0.6129032258064516,1.0,1.0,1.0,1.0,Best maggi near UPES,1,Friday,13,27,1.0
+Shagun Gupta,8117849494,2026-03-31,Egg Noodles,0.4838709677419355,0.75,0.75,0.75,0.75,Great portions,1,Tuesday,14,31,0.75
+Apoorv Bansal,9682772208,2026-03-23,Veg Noodles,0.6774193548387096,0.5,0.75,0.5,0.25,Okay for the price,0,Monday,13,23,0.5
+Jatin Goyal,9952091325,2026-03-23,Chicken Roll,0.8064516129032258,1.0,1.0,1.0,1.0,Chicken momos are a must try,1,Monday,13,23,1.0
+Shweta Pant,9916729990,2026-03-28,Butter Maggi,0.6129032258064516,0.75,0.75,0.75,0.5,Chicken momos are a must try,1,Saturday,13,28,0.6666666666666666
+Supreet Kaur,9673993471,2026-03-20,Chicken Fried Rice,0.8709677419354839,0.75,0.5,0.75,1.0,Will come again,1,Friday,12,20,0.75
+Madhuri Sharma,7581286543,2026-03-18,Veg Roll,0.29032258064516125,1.0,1.0,1.0,1.0,Will come again,1,Wednesday,12,18,1.0
+Vaibhav Bhardwaj,8917634247,2026-03-26,Veg Noodles,0.4193548387096774,0.75,0.5,0.5,0.75,Best cafe near campus,1,Thursday,13,26,0.5833333333333334
+Rhythm Gupta,7520752378,2026-03-28,Egg Curry,0.7419354838709677,0.5,0.75,0.75,0.25,Nothing special but good enough,1,Saturday,13,28,0.5833333333333334
+Krrish Batra,9619196777,2026-03-30,Aloo Pyaz Paratha,0.4838709677419355,1.0,1.0,1.0,1.0,Amazing momos!,1,Monday,14,30,1.0
+Gajendra Kumar Arya,9419121552,2026-03-27,Chicken Momos,0.5161290322580645,0.75,1.0,0.75,0.5,Great portions,1,Friday,13,27,0.75
+Zoya .,8164193837,2026-03-20,Chicken Fried Rice,0.9354838709677419,0.75,0.75,0.75,0.75,Best maggi near UPES,1,Friday,12,20,0.75
+Tushar Saini,8886460539,2026-03-18,Club Sandwich,0.4838709677419355,0.5,0.75,0.5,0.25,Okay for the price,0,Wednesday,12,18,0.5
+Vedika Rai,8187701200,2026-03-28,Aloo Pyaz Paratha,0.3870967741935484,1.0,1.0,1.0,1.0,Affordable and delicious,1,Saturday,13,28,1.0
+Nancy Gumanta,9415334035,2026-03-29,Schezwan Maggi,0.29032258064516125,0.75,0.75,1.0,0.75,Must visit for students,1,Sunday,13,29,0.8333333333333333
+Akshat Kumar Angi,9221003626,2026-03-21,Cheese Burger,0.5161290322580645,0.75,0.75,0.75,0.75,Amazing momos!,1,Saturday,12,21,0.75
+Pratiksha Saini,8698231132,2026-03-30,Aloo Pyaz Paratha,0.29032258064516125,1.0,1.0,1.0,1.0,Best cafe near campus,1,Monday,14,30,1.0
+Sahil Narang,9685863473,2026-03-27,Chicken Burger,0.4193548387096774,1.0,1.0,1.0,1.0,Loved the noodles,1,Friday,13,27,1.0
+Rohan Negi,7252462441,2026-03-26,Schezwan Noodles,0.4838709677419355,0.5,0.75,0.75,0.5,Takes time but okay,1,Thursday,13,26,0.6666666666666666
+Ansh Agrawal,9537415205,2026-03-29,Egg Maggi,0.4838709677419355,0.75,1.0,0.5,0.75,Affordable and delicious,1,Sunday,13,29,0.75
+Abhinav Patel,9542035886,2026-03-18,Egg Maggi,0.5483870967741935,0.5,0.5,0.5,0.75,Nothing special but good enough,0,Wednesday,12,18,0.5833333333333334
+Kanak Saiwal,9563121477,2026-03-29,Schezwan Fried Rice,0.6774193548387096,1.0,1.0,1.0,1.0,Amazing momos!,1,Sunday,13,29,1.0
+Prachi Padodara,7396637649,2026-03-26,Egg Roll,0.6774193548387096,0.0,0.0,0.0,0.25,Taste was off today,0,Thursday,13,26,0.08333333333333331
+Krish Behl,9771367643,2026-03-29,Coffee,0.0967741935483871,0.75,0.75,0.5,1.0,Must visit for students,1,Sunday,13,29,0.75
+Ashutosh Sahu,9519736572,2026-03-17,Egg Noodles,0.4838709677419355,1.0,1.0,1.0,0.75,Affordable and delicious,1,Tuesday,12,17,0.9166666666666667
+Lalit Chaudhary,7771510041,2026-03-22,Paneer Momos,0.7419354838709677,1.0,0.75,1.0,1.0,Amazing momos!,1,Sunday,12,22,0.9166666666666667
+Nandini Gulati,9285563727,2026-03-25,Chicken Roll,0.4193548387096774,0.75,0.75,0.5,0.5,Fresh food every time,1,Wednesday,13,25,0.5833333333333334
+Gaurav Bisht,8719832887,2026-03-23,Simple Maggi,0.5483870967741935,1.0,1.0,0.75,1.0,Fresh food every time,1,Monday,13,23,0.9166666666666667
+Vidhiti Gaur,7038609087,2026-03-27,Schezwan Maggi,0.29032258064516125,0.5,0.5,0.75,0.5,Average experience,1,Friday,13,27,0.5833333333333334
+Vinayak Srivastava,7545594597,2026-03-22,Single Egg Oats,0.4838709677419355,1.0,1.0,0.75,1.0,Will come again,1,Sunday,12,22,0.9166666666666667
+Sonakshi Kundu,7356843172,2026-03-18,Schezwan Fried Rice,0.4838709677419355,0.5,0.25,0.75,0.75,Nothing special but good enough,1,Wednesday,12,18,0.5833333333333334
+Dhiren Batra,9842787299,2026-03-25,Paneer & Cheese Combo,0.9999999999999999,0.75,0.5,0.75,1.0,Cozy place to hang out,1,Wednesday,13,25,0.75
+Rinki Aggarwal,9148250360,2026-03-27,Egg Maggi,0.3870967741935484,1.0,1.0,0.75,1.0,Will come again,1,Friday,13,27,0.9166666666666667
+Adwita .,8968812137,2026-03-22,Paneer Momos,0.8064516129032258,0.5,0.5,0.75,0.5,Okay for the price,0,Sunday,12,22,0.5833333333333334
+Rimani Singhal,7050603163,2026-03-17,Schezwan Maggi,0.29032258064516125,0.5,0.5,0.5,0.25,Average experience,1,Tuesday,12,17,0.41666666666666663
+Ishika Garg,9297775215,2026-03-30,Schezwan Noodles,0.6774193548387096,1.0,1.0,1.0,1.0,Affordable and delicious,1,Monday,14,30,1.0
+Shikhar Singh,7211049999,2026-03-23,Rajma Chawal,0.8709677419354839,1.0,1.0,1.0,0.75,Great portions,1,Monday,13,23,0.9166666666666667
+Archit Singh,9850181935,2026-03-30,Chicken Momos,0.5161290322580645,0.75,1.0,0.75,0.75,Cozy place to hang out,1,Monday,14,30,0.8333333333333333
+Tanisha Kathpal,8728024248,2026-03-24,Chicken Noodles,0.8064516129032258,1.0,1.0,0.75,1.0,Will come again,1,Tuesday,13,24,0.9166666666666667
+Mihir Kumar Batar,9525492573,2026-03-18,Veg Momos,0.4838709677419355,0.75,0.5,0.75,1.0,Best cafe near campus,1,Wednesday,12,18,0.75
+Mohammad Tufail,8784252420,2026-03-23,Paneer Butter Masala,0.8387096774193548,0.5,0.5,0.75,0.5,Food was alright,1,Monday,13,23,0.5833333333333334
+Devanshi Jain,9946553958,2026-03-22,Mango Shake,0.5483870967741935,0.75,1.0,0.75,1.0,Really tasty food,1,Sunday,12,22,0.9166666666666667
+Chaitanya Sethi,9991178885,2026-03-27,Bread Butter,0.29032258064516125,0.5,0.75,0.5,0.25,Food was alright,1,Friday,13,27,0.5
+Arnav Mehta,8156020613,2026-03-31,Chicken Maggi,0.7419354838709677,1.0,1.0,1.0,1.0,Really tasty food,1,Tuesday,14,31,1.0
+Khushi Vishwakarma,8195125977,2026-03-30,Black Tea,0.0,0.75,0.75,1.0,1.0,Really tasty food,1,Monday,14,30,0.9166666666666667
+Prasuk Gupta,9577834855,2026-03-24,Schezwan Chicken Fried Rice,0.6774193548387096,0.75,0.5,0.5,0.75,Cozy place to hang out,1,Tuesday,13,24,0.5833333333333334
+Palak Agarwal,7643704923,2026-03-28,Schezwan Fried Rice,0.8709677419354839,0.75,1.0,1.0,0.75,Best cafe near campus,1,Saturday,13,28,0.9166666666666667
+Karnika Agarwal,9922388090,2026-03-19,Aloo Pyaz Paratha,0.6129032258064516,1.0,1.0,1.0,1.0,Value for money,1,Thursday,12,19,1.0
+Suraj Singh,8547135391,2026-03-23,Veg Momos,0.3870967741935484,0.5,0.75,0.25,0.25,Okay for the price,0,Monday,13,23,0.41666666666666663
+Anant Pundir,8810475894,2026-03-19,Chicken Curry,0.9354838709677419,0.75,0.75,0.5,0.75,Great portions,1,Thursday,12,19,0.6666666666666666
+Kanishk Vikram Singh,7827558317,2026-03-28,Egg Curry,0.4838709677419355,0.75,0.75,0.5,0.75,Best maggi near UPES,1,Saturday,13,28,0.6666666666666666
+Arnav Patel,9531687165,2026-03-25,Egg Maggi,0.29032258064516125,0.75,0.75,0.75,0.5,Will come again,1,Wednesday,13,25,0.6666666666666666
+Anchal Rastogi,8484045292,2026-03-27,Chicken Noodles,0.7096774193548386,0.0,0.0,0.0,0.0,Food was cold,0,Friday,13,27,0.0
+Chhavi Chauhan,8585283645,2026-03-21,Chicken Noodles,0.6129032258064516,1.0,0.75,1.0,0.75,Cozy place to hang out,1,Saturday,12,21,0.8333333333333333
+Ishvajeet Singh,7725015458,2026-03-26,Chicken Burger,0.6129032258064516,1.0,1.0,1.0,0.75,Great portions,0,Thursday,13,26,0.9166666666666667
+Abhinav Bhidyan,9830005727,2026-03-29,Chicken Curry,0.7419354838709677,0.75,0.5,0.5,0.5,Fresh food every time,1,Sunday,13,29,0.5
+Tejal Singh,7014835614,2026-03-31,Lassi,0.6129032258064516,1.0,1.0,1.0,1.0,Chicken momos are a must try,1,Tuesday,14,31,1.0
+Divyanshu Singh,9188183110,2026-03-25,Chicken Cheese Burger,0.9354838709677419,1.0,1.0,1.0,1.0,Amazing momos!,1,Wednesday,13,25,1.0
+Yaman Varshney,9829876811,2026-03-29,Egg Maggi,0.4838709677419355,1.0,0.75,0.75,1.0,Will come again,1,Sunday,13,29,0.8333333333333333
+Mannat .,8527105448,2026-03-24,Egg Roll,0.3870967741935484,0.5,0.75,0.25,0.5,Decent food,1,Tuesday,13,24,0.5
+Vansh Bhatt,8851373735,2026-03-24,Paneer Momos,0.4193548387096774,0.75,1.0,0.5,0.75,Really tasty food,1,Tuesday,13,24,0.75
+Anuj Negi,9115354599,2026-03-23,Chicken Curry,0.9999999999999999,0.75,1.0,0.75,0.75,Must visit for students,1,Monday,13,23,0.8333333333333333
+Kushagra Agarwal,9038195995,2026-03-30,Butter Maggi,0.4193548387096774,0.75,1.0,0.75,0.75,Really tasty food,1,Monday,14,30,0.8333333333333333
+Krish Raj,8199514287,2026-03-28,Egg Omelette,0.16129032258064516,1.0,0.75,1.0,0.75,Best cafe near campus,1,Saturday,13,28,0.8333333333333333
+Praanjal Jain,8757469942,2026-03-26,Veg Momos,0.6129032258064516,1.0,1.0,1.0,1.0,Fresh food every time,1,Thursday,13,26,1.0
+Mrutyunjaya Gouda,9864543049,2026-03-21,Chicken Maggi,0.7419354838709677,1.0,1.0,1.0,0.75,Great portions,1,Saturday,12,21,0.9166666666666667
+Aayush Kumar,9230743797,2026-03-22,Egg Omelette,0.5483870967741935,0.75,0.75,0.75,0.75,Chicken momos are a must try,1,Sunday,12,22,0.75
+Tilak Yadav,8131810617,2026-03-30,Chicken Momos,0.6774193548387096,0.5,0.25,0.75,0.5,Could be better,1,Monday,14,30,0.5
+Chaitanya Agarwal,9665337219,2026-03-20,Schezwan Chicken Fried Rice,0.8709677419354839,1.0,1.0,0.75,0.75,Amazing momos!,1,Friday,12,20,0.8333333333333333
+Sakshi Bhatt,9534073380,2026-03-30,Schezwan Maggi,0.3870967741935484,1.0,1.0,0.75,0.75,Cozy place to hang out,1,Monday,14,30,0.8333333333333333
+Anshika Tomar,7865259205,2026-03-31,Chicken Maggi,0.8064516129032258,0.5,0.5,0.5,0.75,Could be better,0,Tuesday,14,31,0.5833333333333334
+Akshita Goyal,8145810056,2026-03-18,Paneer & Cheese Combo,0.9999999999999999,1.0,1.0,0.75,1.0,Chicken momos are a must try,1,Wednesday,12,18,0.9166666666666667
+Kushal Singhal,8924508349,2026-03-21,Veg Burger,0.29032258064516125,1.0,1.0,1.0,0.75,Will come again,1,Saturday,12,21,0.9166666666666667
+Pranjal Goyal,9315197528,2026-03-31,Aloo Pyaz Paratha,0.29032258064516125,0.75,0.75,1.0,1.0,Great portions,1,Tuesday,14,31,0.9166666666666667
+Chirag Gaba,8039854548,2026-03-24,Egg Noodles,0.4838709677419355,0.75,0.5,0.5,0.5,Amazing momos!,1,Tuesday,13,24,0.5
+Anshul Rathour,7771780854,2026-03-20,Aloo Tikki Burger,0.4838709677419355,0.75,1.0,0.5,0.75,Loved the noodles,1,Friday,12,20,0.75
+Sumit Kumar,9050962024,2026-03-29,Chicken Maggi,0.8064516129032258,0.25,0.25,0.25,0.5,Not worth the wait,1,Sunday,13,29,0.33333333333333337
+Cheena Khandelwal,8339920292,2026-03-24,Cold Coffee,0.29032258064516125,0.75,0.5,1.0,0.5,Really tasty food,1,Tuesday,13,24,0.6666666666666666
+Kashyap Narayan,9598588154,2026-03-26,Chicken Maggi,0.6129032258064516,1.0,1.0,1.0,0.75,Affordable and delicious,0,Thursday,13,26,0.9166666666666667
+Rahul Kumar,7763481198,2026-03-26,Schezwan Chicken Fried Rice,0.6774193548387096,0.0,0.25,0.0,0.0,Too crowded,0,Thursday,13,26,0.08333333333333331
+Manan Shukla,7847393469,2026-03-27,Veg Momos,0.6774193548387096,0.75,1.0,0.5,0.75,Cozy place to hang out,1,Friday,13,27,0.75
+Bhavya Mittal,9847463522,2026-03-23,Schezwan Noodles,0.8064516129032258,0.75,0.75,0.5,0.5,Will come again,1,Monday,13,23,0.5833333333333334
+Divyansh Rajput,9096098221,2026-03-22,Bread Butter,0.4193548387096774,0.75,0.75,1.0,0.75,Fresh food every time,1,Sunday,12,22,0.8333333333333333
+Aryan Dharoch,7563643924,2026-03-17,Aloo Pyaz Paratha,0.3870967741935484,1.0,1.0,1.0,0.75,Amazing momos!,1,Tuesday,12,17,0.9166666666666667
+Srishti Mishra,7054446182,2026-03-24,Grilled Sandwich,0.4516129032258064,0.75,0.5,0.5,0.75,Loved the noodles,1,Tuesday,13,24,0.5833333333333334
+Shashwat Kashyap,9525480907,2026-03-30,Schezwan Chicken Noodles,0.6774193548387096,0.75,0.75,1.0,1.0,Must visit for students,0,Monday,14,30,0.9166666666666667
+Priyanshu Kumar,9533966966,2026-03-22,Chicken Curry,0.7419354838709677,1.0,1.0,1.0,1.0,Chicken momos are a must try,1,Sunday,12,22,1.0
+Abhay Kumar Kashyap,9645630292,2026-03-19,Egg Maggi,0.6129032258064516,0.75,0.75,1.0,0.75,Value for money,1,Thursday,12,19,0.8333333333333333
+Tanvi Vitankar,8824549543,2026-03-24,Chicken Cheese Burger,0.8064516129032258,0.5,0.5,0.5,0.5,Okay for the price,1,Tuesday,13,24,0.5
+Akash Kukreti,9468326160,2026-03-20,Chicken Fried Rice,0.9999999999999999,0.75,0.75,0.75,0.75,Will come again,1,Friday,12,20,0.75
+Ansh Saini,9052101056,2026-03-22,Simple Maggi,0.5483870967741935,0.5,0.25,0.5,0.5,Takes time but okay,1,Sunday,12,22,0.41666666666666663
+Rishika Kanyal,8591363974,2026-03-29,Chicken Fried Rice,0.8064516129032258,0.5,0.5,0.5,0.5,Food was alright,0,Sunday,13,29,0.5
+Vansh Thakral,7525521714,2026-03-21,Paneer Momos,0.6774193548387096,0.75,0.75,0.5,0.5,Best cafe near campus,1,Saturday,12,21,0.5833333333333334
+Ada Jagdhari,9387388337,2026-03-22,Chicken Burger,0.8064516129032258,0.75,0.5,0.5,1.0,Amazing momos!,1,Sunday,12,22,0.6666666666666666
+Sampada Bhardwaj,7744188276,2026-03-21,Veg Noodles,0.7419354838709677,1.0,1.0,1.0,1.0,Cozy place to hang out,1,Saturday,12,21,1.0
+Akshit Singh,8868526649,2026-03-31,Double Egg Oats,0.22580645161290322,0.75,0.75,0.75,0.5,Affordable and delicious,1,Tuesday,14,31,0.6666666666666666
+Akshat Jain,7779782527,2026-03-26,Egg Maggi,0.3870967741935484,0.75,0.75,0.5,0.75,Fresh food every time,1,Thursday,13,26,0.6666666666666666
+Ishita Garg,7036445607,2026-03-28,Paneer Momos,0.4193548387096774,0.75,0.75,0.75,0.75,Loved the noodles,1,Saturday,13,28,0.75
+Anuj -,9167887757,2026-03-31,Veg Sandwich,0.6774193548387096,0.0,0.25,0.25,0.25,Taste was off today,0,Tuesday,14,31,0.25
+Ambrish Chaurasiya,9899152472,2026-03-21,Veg Sandwich,0.4838709677419355,1.0,1.0,0.75,1.0,Value for money,1,Saturday,12,21,0.9166666666666667
+Rishu Raj,7893638503,2026-03-25,Dal Tadka,0.4193548387096774,0.5,0.5,0.5,0.75,Okay for the price,1,Wednesday,13,25,0.5833333333333334
+Prakhar Pranjay,9599038359,2026-03-17,Schezwan Noodles,0.6774193548387096,1.0,1.0,1.0,0.75,Chicken momos are a must try,1,Tuesday,12,17,0.9166666666666667
+Yuvraj Pratap Singh,8850308572,2026-03-25,Single Egg Oats,0.29032258064516125,0.5,0.5,0.75,0.5,Decent food,0,Wednesday,13,25,0.5833333333333334
+Vineet Kumar,7551511484,2026-03-20,Paneer Butter Masala,0.7419354838709677,0.75,1.0,0.5,0.75,Chicken momos are a must try,1,Friday,12,20,0.75
+Yash Tyagi,8653779528,2026-03-18,Veg Fried Rice,0.4193548387096774,0.25,0.25,0.25,0.0,Too crowded,1,Wednesday,12,18,0.16666666666666669
+Kartik Dua,9449682169,2026-03-20,Chicken Sandwich,0.6129032258064516,1.0,1.0,1.0,0.75,Best cafe near campus,1,Friday,12,20,0.9166666666666667
+Vijay Mishra,9827084279,2026-03-28,Chicken Sandwich,0.5161290322580645,0.75,1.0,1.0,1.0,Loved the noodles,1,Saturday,13,28,1.0
+Niharika Tyagi,7766431351,2026-03-23,Cold Coffee,0.5483870967741935,0.75,1.0,0.75,0.5,Best cafe near campus,1,Monday,13,23,0.75
+Gaurav Singh,9333357554,2026-03-24,Veg Noodles,0.5161290322580645,0.25,0.25,0.25,0.25,Too crowded,0,Tuesday,13,24,0.25
+Gaurav Singh,9286384014,2026-03-25,Schezwan Noodles,0.8064516129032258,1.0,1.0,1.0,0.75,Best cafe near campus,1,Wednesday,13,25,0.9166666666666667
+Subhadeep Ghosh,9764502486,2026-03-29,Cold Coffee,0.4838709677419355,0.5,0.5,0.75,0.25,Takes time but okay,1,Sunday,13,29,0.5
+Akshaj Jain,9810054484,2026-03-20,Egg Noodles,0.6774193548387096,1.0,1.0,1.0,0.75,Value for money,0,Friday,12,20,0.9166666666666667
+Aadit Gulati,9748508907,2026-03-28,Paneer Momos,0.7419354838709677,0.5,0.5,0.25,0.75,Food was alright,0,Saturday,13,28,0.5
+Aditya Khatri,8167698610,2026-03-24,Schezwan Chicken Fried Rice,0.7741935483870968,0.5,0.5,0.75,0.75,Takes time but okay,0,Tuesday,13,24,0.6666666666666666
+Shikhar Singh,9691424737,2026-03-27,Rajma Chawal,0.4838709677419355,0.0,0.0,0.0,0.25,Food was cold,0,Friday,13,27,0.08333333333333331
+Nakul Yadav,9572409658,2026-03-28,Schezwan Maggi,0.29032258064516125,0.75,1.0,0.75,0.75,Chicken momos are a must try,1,Saturday,13,28,0.8333333333333333
+Shashvat Saini,8469345683,2026-03-24,Schezwan Chicken Fried Rice,0.9354838709677419,0.75,1.0,0.5,0.5,Best maggi near UPES,1,Tuesday,13,24,0.6666666666666666
+Angel Kwatra,8178608612,2026-03-24,Veg Momos,0.4838709677419355,0.25,0.0,0.25,0.25,Food was cold,0,Tuesday,13,24,0.16666666666666669
+Animesh Gupta,8032775593,2026-03-29,Butter Maggi,0.4838709677419355,1.0,1.0,1.0,1.0,Great portions,1,Sunday,13,29,1.0
+Harsh Singhal,7448089166,2026-03-17,Club Sandwich,0.4838709677419355,0.75,0.5,0.75,1.0,Will come again,1,Tuesday,12,17,0.75
+Krishna Kumar Maurya,7599100953,2026-03-18,Chicken Momos,0.4193548387096774,0.75,0.75,0.5,0.5,Will come again,1,Wednesday,12,18,0.5833333333333334
+Aniket Kiran,9254988206,2026-03-21,Schezwan Fried Rice,0.4838709677419355,0.75,0.75,0.75,0.75,Loved the noodles,1,Saturday,12,21,0.75
+Lakshya Kanjani,7441523529,2026-03-20,Mango Shake,0.3548387096774194,0.75,0.5,1.0,0.5,Will come again,1,Friday,12,20,0.6666666666666666
+Devansh Singh Rawat,9740150759,2026-03-23,Aloo Tikki Burger,0.4193548387096774,0.75,1.0,0.5,0.75,Chicken momos are a must try,1,Monday,13,23,0.75
+Vaibhav Singh,7729777514,2026-03-28,Veg Burger,0.29032258064516125,0.5,0.75,0.75,0.75,Average experience,1,Saturday,13,28,0.75
+Devang Khandelwal,9516202700,2026-03-20,Veg Burger,0.3870967741935484,0.5,0.5,0.5,0.5,Food was alright,1,Friday,12,20,0.5
+Arsh Gupta,8173771720,2026-03-21,Schezwan Noodles,0.8064516129032258,1.0,0.75,1.0,1.0,Loved the noodles,1,Saturday,12,21,0.9166666666666667
+Ojasv Bansal,9219774839,2026-03-27,Veg Noodles,0.4193548387096774,1.0,1.0,1.0,1.0,Affordable and delicious,1,Friday,13,27,1.0
+Divyansh Rana,8265625330,2026-03-26,Tea,0.0967741935483871,0.75,0.75,0.75,0.75,Chicken momos are a must try,1,Thursday,13,26,0.75
+Sarthak Rawat,9736096655,2026-03-22,Tea,0.25806451612903225,0.5,0.75,0.5,0.75,Takes time but okay,1,Sunday,12,22,0.6666666666666666
+Himanshu Baghel,9376354180,2026-03-24,Chocolate Shake,0.4193548387096774,0.75,0.75,1.0,1.0,Value for money,1,Tuesday,13,24,0.9166666666666667
+Yash Srivastava,9442747037,2026-03-25,Dal Tadka,0.6129032258064516,0.75,0.75,0.75,1.0,Best cafe near campus,1,Wednesday,13,25,0.8333333333333333
+Vansh Bhatia,9998054615,2026-03-25,Schezwan Fried Rice,0.8064516129032258,0.0,0.0,0.0,0.25,Food was cold,0,Wednesday,13,25,0.08333333333333331
+Pravesh Kumar,7724305904,2026-03-22,Chicken Fried Rice,0.9999999999999999,0.5,0.5,0.5,0.5,Could be better,0,Sunday,12,22,0.5
+Aadyant Gupta,8539372360,2026-03-23,Tea,0.0,1.0,1.0,1.0,1.0,Fresh food every time,1,Monday,13,23,1.0
+Nipun Agrawal,9679519112,2026-03-28,Chicken Maggi,0.8064516129032258,0.75,0.5,1.0,0.75,Great portions,1,Saturday,13,28,0.75
+Aksh Tyagi,8216740197,2026-03-25,Veg Burger,0.3870967741935484,0.0,0.0,0.25,0.0,Food was cold,0,Wednesday,13,25,0.08333333333333331
+Hiten Gupta,9843446826,2026-03-22,Chicken Cheese Burger,0.5483870967741935,0.5,0.5,0.5,0.75,Could be better,0,Sunday,12,22,0.5833333333333334
+Smriti Walia,8871265269,2026-03-22,Chicken Curry,0.8387096774193548,0.5,0.75,0.75,0.25,Nothing special but good enough,1,Sunday,12,22,0.5833333333333334
+Tanu Sharma,7372363359,2026-03-28,Chicken Noodles,0.9999999999999999,1.0,1.0,0.75,1.0,Must visit for students,1,Saturday,13,28,0.9166666666666667
+Anchita Sharma,7285017682,2026-03-24,Schezwan Noodles,0.5806451612903225,0.0,0.0,0.0,0.0,Service is slow,0,Tuesday,13,24,0.0
+Siddharth Negi,9452587010,2026-03-21,Veg Momos,0.29032258064516125,0.25,0.5,0.0,0.25,Food was cold,0,Saturday,12,21,0.25
+Siddarth Valasubramanian,8492228802,2026-03-21,Simple Maggi,0.3548387096774194,1.0,0.75,1.0,1.0,Best maggi near UPES,1,Saturday,12,21,0.9166666666666667
+Yadvi Aggarwal,7567276174,2026-03-21,Chicken Roll,0.4193548387096774,0.5,0.75,0.5,0.75,Okay for the price,1,Saturday,12,21,0.6666666666666666
+Dhruv Thakur,9869849511,2026-03-20,Egg Fried Rice,0.4838709677419355,0.75,0.75,0.75,0.75,Affordable and delicious,1,Friday,12,20,0.75
+Vasu Dev Saini,8973709724,2026-03-18,Schezwan Chicken Fried Rice,0.6774193548387096,0.5,0.25,0.5,0.5,Nothing special but good enough,0,Wednesday,12,18,0.41666666666666663
+Aditya Chandel,8444788100,2026-03-28,Veg Noodles,0.4193548387096774,0.25,0.25,0.25,0.0,Taste was off today,0,Saturday,13,28,0.16666666666666669
+Ayush Bajpai,8195585469,2026-03-20,Simple Maggi,0.16129032258064516,0.5,0.5,0.5,0.5,Food was alright,1,Friday,12,20,0.5
+Utkarsh Saroha,8779967676,2026-03-22,Chicken Roll,0.4193548387096774,1.0,0.75,0.75,0.75,Value for money,1,Sunday,12,22,0.75
+Pranav R Nair,7694120751,2026-03-18,Chicken Roll,0.6129032258064516,1.0,1.0,1.0,1.0,Will come again,0,Wednesday,12,18,1.0
+Anshika Agarwal,8146855845,2026-03-28,Black Tea,0.0,1.0,1.0,0.75,1.0,Chicken momos are a must try,1,Saturday,13,28,0.9166666666666667
+Kashish Rathour,8420399639,2026-03-25,Schezwan Noodles,0.4838709677419355,0.75,0.75,0.5,0.75,Will come again,1,Wednesday,13,25,0.6666666666666666
+Tushar Kumar,9941473195,2026-03-29,Chicken Momos,0.7419354838709677,1.0,0.75,1.0,0.75,Really tasty food,1,Sunday,13,29,0.8333333333333333
+Vartika Pandey,8755076693,2026-03-28,Schezwan Fried Rice,0.5806451612903225,0.5,0.75,0.5,0.25,Okay for the price,0,Saturday,13,28,0.5
+Umesh Mamgai,9582498004,2026-03-19,Cheese Burger,0.6129032258064516,0.75,1.0,0.75,0.75,Chicken momos are a must try,1,Thursday,12,19,0.8333333333333333
+Yash Aggarwal,7428572252,2026-03-20,Mix Paratha,0.3548387096774194,1.0,1.0,1.0,0.75,Fresh food every time,1,Friday,12,20,0.9166666666666667
+Prekshit Jain,9941039390,2026-03-20,Egg Maggi,0.29032258064516125,0.0,0.0,0.0,0.0,Not worth the wait,0,Friday,12,20,0.0
+Aakriti Dhawan,9330509175,2026-03-28,Egg Roll,0.29032258064516125,0.25,0.0,0.5,0.0,Too crowded,0,Saturday,13,28,0.16666666666666669
